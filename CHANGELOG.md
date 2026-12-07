@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.5.0] - 2026-08-11
+
+### Added
+- **Orange tray icon state**: the Ollama logo is now tinted **orange** when spending is over the monthly budget pace; green remains for under pace and red for connection/API failures.
+- **Dynamic daily rate**: new `dynamic_daily_rate()` helper computes the daily spend required to deplete the remaining included balance by the end of the billing period (`remaining_included / days_remaining`).
+- Added `dynamic_daily` to `latest_state` so the dynamic rate is cached and available for tooltips and menus.
+
+### Changed
+- **Tray tooltip title redesigned** to a compact three-part summary: `${dynamic_daily}/${target_daily} per day · {plan} plan`.
+- **Tooltip figures line now shows usage vs. expected**: `${used}/${expected} used · ${remaining} left` (with purchased credits shown separately when present).
+- **Details menu daily-rate labels split** into `Dynamic daily rate` and `Target daily rate` so both the original plan pace and the remaining-balance pace are visible.
+- README updated to document the new green/orange/red icon states.
+
+### Removed
+- Status text (`On rate` / `Over rate`) removed from the tooltip title; pacing is now communicated by icon color and the title format.
+
 ## [0.4.0] - 2026-08-11
 
 ### Added

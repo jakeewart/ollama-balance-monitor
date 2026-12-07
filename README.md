@@ -2,7 +2,7 @@
 
 A lightweight system tray monitor for your [Ollama](https://ollama.com) cloud balance.
 
-It polls `https://ollama.com/api/balance` at a set interval and shows the Ollama logo in your system tray. The icon is tinted **green** when you are under your monthly budget pace, and **red** when you are spending faster than expected. Hovering over the tray icon shows your current usage, remaining balance, daily budget rate, and expected spend so far.
+It polls `https://ollama.com/api/balance` at a set interval and shows the Ollama logo in your system tray. The icon is tinted **green** when you are under your monthly budget pace, **orange** when you are over it, and **red** when the balance cannot be reached. Hovering over the tray icon shows your current usage, remaining balance, daily budget rate, and expected spend so far.
 
 Ollama API documentation: https://docs.ollama.com/api/introduction
 
@@ -13,7 +13,7 @@ Ollama API documentation: https://docs.ollama.com/api/introduction
 ## Features
 
 - Live balance check from the Ollama cloud balance API
-- Tray icon tinted green or red based on monthly budget pacing
+- Tray icon tinted green, orange, or red based on monthly budget pacing and connection status
 - Monthly budget automatically derived from your Ollama Pro `allowance_usd`
 - Daily expected spend calculated from the number of days in your billing period
 - Manual refresh from the tray menu
